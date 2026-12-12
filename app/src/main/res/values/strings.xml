@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PowerBill Estimator</string>
+    <string name="title_bill_list">Saved Bills</string>
+    <string name="title_view_bill">Bill Details</string>
+    <string name="title_update_bill">Update Bill</string>
+    <string name="title_about">About App &amp; Student</string>
+
+    <string name="usage_instructions">How to use: Select a billing month (Jan-Dec), enter electricity used (1-1000 kWh), adjust rebate (0%-5%), tap Calculate to view charges on this screen, then tap Save to store locally.</string>
+    <string name="about_details">Student Name: MUHAMMAD SYAKIR BIN MUHAMAD FARID\nStudent ID: 2023168647\nCourse: ICT602 - Mobile Technology and Development\n\nDetailed Guide:\n1. Choose Month (Jan to Dec).\n2. Enter kWh usage between 1 and 1000.\n3. Set Rebate slider between 0% and 5%.\n4. Tap Calculate to see Total Charges and Final Cost.\n5. Tap Save to store in SQLite.\n6. Open Saved Bills to tap a row and View, Update, or Delete.</string>
+    <string name="copyright_notice">Copyright © 2026 YOUR FULL NAME. All rights reserved.</string>
+    <string name="github_url_html"><![CDATA[<a href="https://github.com/your-username/ict602-electricity-bill">Project GitHub Repository</a>]]></string>
+
+    <string-array name="months_array">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </string-array>
+</resources>

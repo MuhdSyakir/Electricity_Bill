@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.ElectricityEstimator" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary_teal</item>
+        <item name="colorPrimaryDark">@color/primary_dark_teal</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+    <style name="Theme.ElectricityEstimator" parent="Base.Theme.ElectricityEstimator" />
+</resources>

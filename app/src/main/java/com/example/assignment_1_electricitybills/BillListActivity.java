@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
+import android.widget.Button;
 import android.widget.ListView;
 import android.widget.Toast;
 
@@ -23,6 +24,7 @@ public class BillListActivity extends AppCompatActivity {
     ListView listViewBills;
     String[] displayItems;
     int[] billIds;
+    Button buttonBack;
     public static BillListActivity bla;
 
     @Override
@@ -33,6 +35,7 @@ public class BillListActivity extends AppCompatActivity {
         bla = this;
         dbcenter = new DataHelper(this);
         listViewBills = findViewById(R.id.listViewBills);
+        buttonBack = findViewById(R.id.buttonBackList);
         RefreshList();
     }
 
@@ -59,6 +62,13 @@ public class BillListActivity extends AppCompatActivity {
             displayItems[i] = month + " - RM " + String.format(Locale.ENGLISH, "%.2f", finalCost);
         }
         cursor.close();
+
+        buttonBack.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
 
         listViewBills.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, displayItems));
         listViewBills.setSelected(true);

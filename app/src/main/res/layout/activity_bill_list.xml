@@ -3,21 +3,33 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_light"
-    android:orientation="vertical"
-    android:padding="12dp">
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
-        android:text="Tap a bill entry to View, Update, or Delete"
-        android:textColor="@color/text_muted"
-        android:textSize="13sp" />
+        android:padding="20dp"
+        android:text="Saved Bills List"
+        android:textColor="@color/text_dark"
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
     <ListView
         android:id="@+id/listViewBills"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:background="@color/card_white" />
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:paddingHorizontal="16dp" />
 
+    <Button
+        android:id="@+id/buttonBackList"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:backgroundTint="@color/text_muted"
+        android:text="Back to Calculator"
+        android:textAllCaps="false" />
 </LinearLayout>

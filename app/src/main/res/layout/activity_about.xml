@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:background="@color/bg_light"
     android:fillViewport="true"
-    android:fitsSystemWindows="true"> <!-- FIX 1: Prevents status bar/notch overlap -->
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -29,7 +29,7 @@
                 android:layout_marginTop="8dp"
                 android:contentDescription="Student Picture"
                 android:scaleType="fitCenter"
-                android:src="@drawable/picture1" /> <!-- FIX 2: adjustViewBounds ensures height scales with width -->
+                android:src="@drawable/picture1" />
 
             <TextView
                 android:id="@+id/textViewAboutDetails"
